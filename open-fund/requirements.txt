@@ -1,0 +1,9 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+numpy>=1.24
+pandas>=2.0
+pyarrow>=12.0
+scipy>=1.10
+matplotlib>=3.7
+requests>=2.31
+beautifulsoup4>=4.12
+joblib>=1.3
